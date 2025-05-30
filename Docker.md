@@ -105,5 +105,51 @@ Some of these commands have additional parameters you can include by adding a fl
 | `--rm`   | Automatically remove container on exit      |
 | `-v`     | Mount volume (e.g., `-v host:container`)    |
 
+## Dockerfiles
 
+A Dockerfile is a simple text file that contains a series of instructions and commands used to automate the process of building a Docker image. Each instruction in a Dockerfile is executed in order, and each one modifies the image in a specific way.
+In essence, a Dockerfile is like a recipe for creating a Docker container image. 
 
+### How Dockerfiles work
+When you run the command "docker build" using a Dockerfile, Docker reads through the file, executes each instruction, and creates an image layer for each instruction. Each layer represents a modification made to the image during the build process.
+Docker caches each layer, so if a layer hasn’t changed, Docker reuses the cache to speed up the build process.
+After all instructions are processed, Docker assembles the final image, which can then be run as a container.
+
+Here’s an overview of some key instructions you’ll find in a Dockerfile:
+
+* FROM: Specifies the base image for the container 
+
+* RUN: Executes commands inside the image during the build 
+
+* COPY: Copies files from the host machine into the image 
+
+* ADD: Similar to COPY, but it can also handle URLs and tarballs
+
+* WORKDIR: Sets the working directory for subsequent commands 
+
+* CMD: Defines the default command to run when the container starts 
+
+* ENTRYPOINT: Specifies a command that always runs when the container starts, often used to configure the container’s default behavior
+
+* EXPOSE: Specifies which network ports the container should listen to 
+
+### Example
+
+```bash
+FROM python:3.12
+WORKDIR /usr/local/app
+
+# Install the application dependencies
+COPY requirements.txt ./
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Copy in the source code
+COPY src ./src
+EXPOSE 5000
+
+# Setup an app user so the container doesn't run as the root user
+RUN useradd app
+USER app
+
+CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8080"]
+```
