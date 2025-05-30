@@ -81,7 +81,7 @@ docker --version
 | `docker pull <image>`      | Download image from Docker Hub |
 | `docker images`            | List all local images          |
 | `docker rmi <image>`       | Remove one or more images      |
-| `docker build -t <name> .` | Build image from Dockerfile    |
+| `docker build -t <name>` | Build image from Dockerfile    |
 | `docker run <image>`               | Run a container from an image           |
 | `docker ps`                        | List running containers                 |
 | `docker kill <container_id>`       | Stop a container             |
