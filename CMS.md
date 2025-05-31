@@ -63,41 +63,44 @@ Now that's all out of the way, we can finally begin.
 
 ![afbeelding](https://github.com/user-attachments/assets/7a83a1bd-df7b-4aa0-acbb-aad2eeeb6c56)
 
+## General info
 Here are a few key features you'll see in the Dashboard:
-3. Themes
+* Themes
 
     Appearance > Themes: You can change the look and feel of your website by selecting a theme. WordPress comes with a default theme, but you can browse free themes or install premium ones. You can also customize themes further using the Customizer.
 
-4. Plugins
+* Plugins
 
     Plugins > Add New: Plugins are like apps for your website. They add functionality, such as contact forms, SEO tools, or social media integrations. You can search for plugins, install, and activate them easily.
 
-5. Pages & Posts
+* Pages & Posts
 
     Pages > Add New: This is where you can create static pages, like "About Us", "Contact", or "Privacy Policy."
 
     Posts > Add New: This is where you create blog posts. If your website has a blog section, this is where you'll publish articles.
 
-6. Settings
+* Settings
 
     Settings > General: You can set your website’s title, tagline, and time zone.
 
-    Settings > Permalinks: You can choose how the URLs for your posts and pages will look (e.g., yourdomain.com/about-us).
+    Settings > Permalinks: You can choose how the URLs for your posts and pages will look (e.g., domainname.com/about-us).
 
-7. Customization
+* Customization
 
     Appearance > Customize: This gives you a live preview of your site as you make changes. You can customize colors, fonts, header settings, and more depending on the theme you’re using.
 
-8. Widgets & Menus
+* Widgets & Menus
 
     Appearance > Widgets: Widgets are small blocks that you can place in sidebars, footers, or other areas of your website. Examples include search bars, recent posts, and social media links.
 
     Appearance > Menus: Here, you can create navigation menus for your site, making it easy for visitors to explore different pages.
 
-9. Media
+* Media
 
     Media > Add New: This is where you can upload images, videos, and other media to use in your posts and pages.
 
-10. User Management
+* User Management
 
     Users > All Users: You can manage other users who have access to your site, and assign different roles like "Editor", "Author", or "Contributor".
+
+## Customizing our page
