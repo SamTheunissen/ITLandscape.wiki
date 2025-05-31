@@ -153,3 +153,21 @@ USER app
 
 CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8080"]
 ```
+## Docker Compose
+You may have noticed that it can be quite cumbersome to manage many different containers showing up in your dashboard or terminal. Thankfully Docker Inc. made a tool to streamline managing multiple containers. This tool allows you to start and stop multiple containers at once.
+
+## Example
+```bash
+include:
+   - infra.yaml
+services:
+  web:
+    build: .
+    ports:
+      - "8000:5000"
+    develop:
+      watch:
+        - action: sync
+          path: .
+          target: /code
+```
