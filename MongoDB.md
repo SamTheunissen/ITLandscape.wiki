@@ -20,3 +20,28 @@ One of the key advantages of NoSQL databases is their flexibility. Since they do
 Scalability is another important feature. NoSQL databases are often designed to scale horizontally, meaning they can handle large amounts of data by adding more servers or nodes, rather than scaling up (adding more power to a single machine), which is common with relational databases.
 
 ## Setup
+
+Like we did with WordPress, let's first get the image from Docker Hub with the following command:
+
+```bash
+docker pull mongo
+```
+
+Then choose a directory you want your files to end up in and make another Docker-compose.yml file with as contents:
+
+```bash
+version: '3.7'
+services:
+  mongodb:
+    image: mongo:latest
+    container_name: mongodb_container
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: root
+      MONGO_INITDB_ROOT_PASSWORD: 12345678
+    ports:
+      - 27017:27017
+    volumes:
+      - ./docker/mongodb_data:/data/db
+      - ./docker/init-mongo.js:/docker-entrypoint-initdb.d/init-mongo.js
+```
+![afbeelding](https://github.com/user-attachments/assets/55c8cca7-d02c-4a1e-8118-592466c5580e)
