@@ -1,7 +1,7 @@
 # CMS
 Looking to build or manage a website without the hassle of coding? A Content Management System (CMS) is the solution you need! Whether you're running a blog, an e-commerce site, or a business page, a CMS makes it easy to create, update, and organize content—all with a user-friendly interface. No technical expertise required! Discover how a CMS can save you time, simplify your workflow, and help your website grow seamlessly. Let’s dive in!
 
-## Example
+## Setup
 
 In my example I'll be using [WordPress](https://wordpress.com/).
 
@@ -104,3 +104,18 @@ Here are a few key features you'll see in the Dashboard:
     Users > All Users: You can manage other users who have access to your site, and assign different roles like "Editor", "Author", or "Contributor".
 
 ## Customizing our page
+
+First as described above, we best begin by choosing a theme.
+To keep it simple, I went to Appearance > Themes, chose add new, and searched for Personal Resume.
+
+![afbeelding](https://github.com/user-attachments/assets/0ae74f78-e6b8-47db-a905-c27cd91caf53)
+
+This was what I found and will be using. It's as simple as pressing install, waiting a few moments and pressing activate.Now we have this:
+
+![afbeelding](https://github.com/user-attachments/assets/8f80cbde-5599-4dab-ad17-fe85a4c1bea6)
+
+Now we're getting somewhere! Now to change further details in this you see in the previous image top left the customize button. Click that and your own adventure can begin.
+
+![afbeelding](https://github.com/user-attachments/assets/11b90036-7453-4e9b-8acd-b6b0505e100f)
+
+Good luck and have fun! 
