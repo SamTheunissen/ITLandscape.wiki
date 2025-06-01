@@ -109,9 +109,6 @@ The rest is up to you, but here are some basic commands to get you started:
 
 | **Command**                                                                                                         | **Explanation**                                                                       |
 | ------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
-| `mongosh`                                                                                                           | Starts the MongoDB shell and connects to a local MongoDB instance.                    |
-| `mongosh "mongodb://localhost:27017/myDatabase"`                                                                    | Connects to a specific database on a local MongoDB instance.                          |
-| `mongosh "mongodb://username:password@remote_host:27017/myDatabase"`                                                | Connects to a remote MongoDB instance with authentication.                            |
 | `show dbs`                                                                                                          | Lists all databases on the current MongoDB server.                                    |
 | `use myDatabase`                                                                                                    | Switches to the specified database (or creates it if it doesn't exist).               |
 | `show collections`                                                                                                  | Lists all collections (tables) in the current database.                               |
