@@ -5,4 +5,4 @@ These subjects are listed below with links to their respective pages:
 * [[Docker]]
 * [[CMS]]
 * [[MongoDB]]
-* [[CI/CD]]
+* [CI/CD](https://github.com/SamTheunissen/ITLandscape/wiki/CICD)
