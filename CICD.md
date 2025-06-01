@@ -46,7 +46,7 @@ First go to your GitHub directory you want to have a CI/CD pipeline.
 
 ![afbeelding](https://github.com/user-attachments/assets/80500ad7-0a26-4fec-adeb-6e6cdf50bdcb)
 
-This is where i have added mine. Disregard the .github/workflows folder as that was created by aading this pipeline. From here on the top go to "Actions" tab.
+This is where i have added mine. Disregard the .github/workflows folder as that was created by adding this pipeline. From here on the top go to "Actions" tab.
 
 ![afbeelding](https://github.com/user-attachments/assets/1eb634bd-11c6-4a27-aa5c-cb0590b60e18)
 
