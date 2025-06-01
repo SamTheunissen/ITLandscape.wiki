@@ -112,7 +112,6 @@ The rest is up to you, but here are some basic commands to get you started:
 | `show dbs`                                                                                                          | Lists all databases on the current MongoDB server.                                    |
 | `use myDatabase`                                                                                                    | Switches to the specified database (or creates it if it doesn't exist).               |
 | `show collections`                                                                                                  | Lists all collections (tables) in the current database.                               |
-| `use newDatabase`                                                                                                   | Creates or switches to a new database.                                                |
 | `db.dropDatabase()`                                                                                                 | Drops the current database.                                                           |
 | `db.createCollection("myCollection")`                                                                               | Creates a new collection (table) in the current database.                             |
 | `db.myCollection.drop()`                                                                                            | Drops a collection from the current database.                                         |
